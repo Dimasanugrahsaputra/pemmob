@@ -1,4 +1,4 @@
-package com.example.tugas10
+package com.example.praktikum8
 
 import io.flutter.embedding.android.FlutterActivity
 

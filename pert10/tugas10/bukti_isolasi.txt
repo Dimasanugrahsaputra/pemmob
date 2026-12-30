@@ -1,0 +1,91 @@
+==========================================
+PENGUJIAN ISOLASI DATA - TABUNGKU
+TUGAS PERTEMUAN 10
+==========================================
+
+[1] Login akun Budi
+Login Budi berhasil.
+
+[2] Login akun Ani
+Login Ani berhasil.
+
+[3] Budi membuat kegiatan
+Kegiatan Budi berhasil dibuat.
+ID Kegiatan: 2
+
+==========================================
+[4] BUDI MEMBACA KEGIATAN MILIKNYA
+TARGET: HTTP 200
+==========================================
+HTTP/1.1 200 OK
+date: Wed, 30 Dec 2026 13:44:14 GMT
+server: uvicorn
+content-length: 200
+content-type: application/json
+
+{"judul":"Makan siang Budi","tanggal":"2026-12-30","selesai":false,"tipe":"pengeluaran","nominal":15000,"kategori":"Makan","id":2,"created_at":"2026-12-30T20:44:14","updated_at":"2026-12-30T20:44:14"}
+
+==========================================
+[5] ANI MENCOBA MEMBACA KEGIATAN BUDI
+TARGET: HTTP 404
+==========================================
+HTTP/1.1 404 Not Found
+date: Wed, 30 Dec 2026 13:44:14 GMT
+server: uvicorn
+content-length: 37
+content-type: application/json
+
+{"detail":"Kegiatan tidak ditemukan"}
+
+==========================================
+[6] ANI MENCOBA MENGUBAH KEGIATAN BUDI
+TARGET: HTTP 404
+==========================================
+HTTP/1.1 404 Not Found
+date: Wed, 30 Dec 2026 13:44:14 GMT
+server: uvicorn
+content-length: 37
+content-type: application/json
+
+{"detail":"Kegiatan tidak ditemukan"}
+
+==========================================
+[7] ANI MENCOBA PATCH KEGIATAN BUDI
+TARGET: HTTP 404
+==========================================
+HTTP/1.1 404 Not Found
+date: Wed, 30 Dec 2026 13:44:14 GMT
+server: uvicorn
+content-length: 37
+content-type: application/json
+
+{"detail":"Kegiatan tidak ditemukan"}
+
+==========================================
+[8] ANI MENCOBA MENGHAPUS KEGIATAN BUDI
+TARGET: HTTP 404
+==========================================
+HTTP/1.1 404 Not Found
+date: Wed, 30 Dec 2026 13:44:14 GMT
+server: uvicorn
+content-length: 37
+content-type: application/json
+
+{"detail":"Kegiatan tidak ditemukan"}
+
+==========================================
+[9] BUDI MEMERIKSA KEMBALI KEGIATANNYA
+TARGET: HTTP 200 DAN DATA TETAP UTUH
+==========================================
+HTTP/1.1 200 OK
+date: Wed, 30 Dec 2026 13:44:14 GMT
+server: uvicorn
+content-length: 200
+content-type: application/json
+
+{"judul":"Makan siang Budi","tanggal":"2026-12-30","selesai":false,"tipe":"pengeluaran","nominal":15000,"kategori":"Makan","id":2,"created_at":"2026-12-30T20:44:14","updated_at":"2026-12-30T20:44:14"}
+
+==========================================
+PENGUJIAN SELESAI
+Periksa seluruh HTTP Status di atas.
+==========================================
