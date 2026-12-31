@@ -1,0 +1,21 @@
+PASS | Health: 200
+PASS | Login Budi: 200
+PASS | Login Ani: 200
+PASS | GET profil Ani: 200
+PASS | PATCH target 0: 200
+PASS | Nilai target pada respons: 0
+PASS | PATCH target 10000000: 200
+PASS | Nilai target pada respons: 10000000
+PASS | PATCH target 75000: 200
+PASS | Nilai target pada respons: 75000
+PASS | Target di luar batas -1: 422
+PASS | Target di luar batas 10000001: 422
+PASS | GET profil Budi: 200
+PASS | Target Budi tersimpan: 75000
+PASS | GET profil Ani: 200
+PASS | Target Ani tidak berubah: 20000
+PASS | PATCH tanpa token: 401
+PASS | Login Budi: 200
+PASS | GET setelah login ulang: 200
+PASS | Target tetap setelah login ulang: 75000
+SEMUA PENGUJIAN TARGET LULUS

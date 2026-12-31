@@ -1,0 +1,40 @@
+00:00 +0: loading C:/Semester 5/pemmob/pert11/tugas11/test/auth_api_test.dart
+00:00 +0: C:/Semester 5/pemmob/pert11/tugas11/test/auth_api_test.dart: Login mengirim form dan menyimpan sesi
+00:00 +1: C:/Semester 5/pemmob/pert11/tugas11/test/auth_api_test.dart: Login salah tidak menyimpan sesi
+00:00 +2: C:/Semester 5/pemmob/pert11/tugas11/test/auth_api_test.dart: Sesi dipulihkan dari storage
+00:00 +3: C:/Semester 5/pemmob/pert11/tugas11/test/auth_api_test.dart: ApiClient menambahkan header Authorization
+00:00 +4: C:/Semester 5/pemmob/pert11/tugas11/test/auth_api_test.dart: hapusSesi mengosongkan semuanya
+00:00 +5: C:/Semester 5/pemmob/pert11/tugas11/test/cache_client_test.dart: online GET menyimpan cache
+00:00 +6: C:/Semester 5/pemmob/pert11/tugas11/test/cache_client_test.dart: offline memakai cache dan waktu, online pulih
+00:00 +7: C:/Semester 5/pemmob/pert11/tugas11/test/cache_client_test.dart: offline tanpa cache melempar galat
+00:00 +8: C:/Semester 5/pemmob/pert11/tugas11/test/cache_client_test.dart: POST tidak di-cache atau memakai fallback
+00:00 +9: C:/Semester 5/pemmob/pert11/tugas11/test/cache_client_test.dart: akun lain tidak memakai cache meskipun cache lama ada
+00:00 +10: C:/Semester 5/pemmob/pert11/tugas11/test/cache_client_test.dart: logout menghapus cache dan status offline
+00:00 +11: C:/Semester 5/pemmob/pert11/tugas11/test/cache_client_test.dart: HTTP 401 tidak mengambil cache
+00:00 +12: C:/Semester 5/pemmob/pert11/tugas11/test/cache_client_test.dart: timeout mengambil cache
+00:00 +13: C:/Semester 5/pemmob/pert11/tugas11/test/cache_client_test.dart: GET lama tidak menulis cache setelah logout
+00:00 +14: C:/Semester 5/pemmob/pert11/tugas11/test/format_test.dart: Tanggal SQL YYYY-MM-DD
+00:00 +15: C:/Semester 5/pemmob/pert11/tugas11/test/format_test.dart: Rupiah benar
+00:00 +16: C:/Semester 5/pemmob/pert11/tugas11/test/health_service_test.dart: Health /health berhasil tanpa server nyata
+00:00 +17: C:/Semester 5/pemmob/pert11/tugas11/test/kegiatan_api_test.dart: fromJson dan toJson
+00:00 +18: C:/Semester 5/pemmob/pert11/tugas11/test/kegiatan_api_test.dart: GET dengan filter tanggal
+00:00 +19: C:/Semester 5/pemmob/pert11/tugas11/test/kegiatan_api_test.dart: POST mengirim JSON
+00:00 +20: C:/Semester 5/pemmob/pert11/tugas11/test/kegiatan_api_test.dart: PUT mengirim semua field
+00:00 +21: C:/Semester 5/pemmob/pert11/tugas11/test/kegiatan_api_test.dart: PATCH hanya mengirim selesai
+00:00 +22: C:/Semester 5/pemmob/pert11/tugas11/test/kegiatan_api_test.dart: DELETE 204
+00:00 +23: C:/Semester 5/pemmob/pert11/tugas11/test/kegiatan_api_test.dart: pesan 422 terbaca
+00:00 +24: C:/Semester 5/pemmob/pert11/tugas11/test/laporan_api_test.dart: GET laporan harian
+00:00 +25: C:/Semester 5/pemmob/pert11/tugas11/test/laporan_api_test.dart: GET laporan rentang termasuk hari kosong
+00:00 +26: C:/Semester 5/pemmob/pert11/tugas11/test/laporan_api_test.dart: rentang tidak valid 400
+00:00 +27: C:/Semester 5/pemmob/pert11/tugas11/test/refresh_token_test.dart: Refresh berhasil, menyimpan token dan retry request
+00:00 +28: C:/Semester 5/pemmob/pert11/tugas11/test/refresh_token_test.dart: Request hanya diulang satu kali setelah refresh
+00:00 +29: C:/Semester 5/pemmob/pert11/tugas11/test/refresh_token_test.dart: Refresh ditolak 401 menyebabkan logout
+00:00 +30: C:/Semester 5/pemmob/pert11/tugas11/test/refresh_token_test.dart: Refresh ditolak 403 menyebabkan logout
+00:00 +31: C:/Semester 5/pemmob/pert11/tugas11/test/refresh_token_test.dart: Refresh gagal karena koneksi tidak menyebabkan logout
+00:00 +32: C:/Semester 5/pemmob/pert11/tugas11/test/refresh_token_test.dart: Refresh gagal karena timeout tidak menyebabkan logout
+00:00 +33: C:/Semester 5/pemmob/pert11/tugas11/test/refresh_token_test.dart: Server error 500 saat refresh tidak logout
+00:00 +34: C:/Semester 5/pemmob/pert11/tugas11/test/refresh_token_test.dart: Tiga request bersamaan hanya satu refresh
+00:00 +35: C:/Semester 5/pemmob/pert11/tugas11/test/refresh_token_test.dart: Respons 401 terlambat tidak memicu refresh kedua
+00:00 +36: C:/Semester 5/pemmob/pert11/tugas11/test/refresh_token_test.dart: Login gagal 401 tidak memicu refresh
+00:00 +37: C:/Semester 5/pemmob/pert11/tugas11/test/widget_test.dart: Ringkasan menampilkan nilai skenario satu hari
+00:01 +38: All tests passed!
