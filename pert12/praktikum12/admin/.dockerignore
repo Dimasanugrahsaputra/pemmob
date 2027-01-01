@@ -1,0 +1,12 @@
+vendor
+node_modules
+.env
+.env.*
+!.env.example
+storage/**
+bootstrap/cache/*.php
+database/database.sqlite*
+public/js/filament
+public/css/filament
+public/fonts/filament
+.git

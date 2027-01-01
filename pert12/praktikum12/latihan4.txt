@@ -1,0 +1,6 @@
+LATIHAN MANDIRI NOMOR 4 - TOGGLECOLUMN 
+ 
+ToggleColumn memungkinkan admin menonaktifkan akun tanpa menghapus data pengguna dan riwayat kegiatan. 
+FastAPI menolak akses akun nonaktif dengan HTTP 403 melalui get_current_user. 
+Penghapusan akun berisiko menghapus kegiatan terkait melalui ON DELETE CASCADE. 
+ToggleColumn memungkinkan akun diaktifkan kembali tanpa kehilangan data. 
